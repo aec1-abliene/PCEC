@@ -1,5 +1,15 @@
 [
   {
+    "id": 580,
+    "date": "Dec 06, 2026",
+    "category": "Industrial Tech",
+    "title": "Engineering Operational Resilience: Navigating Texas Grid Realities for Commercial and Industrial Facilities",
+    "summary": "As Texas commercial and industrial sectors face escalating grid demands and environmental volatility, robust behind-the-meter infrastructure is no longer optional\u2014it is the baseline for operational survival.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I spend a significant amount of time evaluating the macro-level conversations shaping our industry\u2014such as recent dialogues on utility challenges and grid resilience. For heavy commercial and industrial (C&I) operators across Texas, the writing on the wall is clear: reliance on the public grid alone is a vulnerability. Between extreme weather events, surging industrial demand, and complex regulatory shifts, facilities must transition from reactive maintenance to proactive, high-availability power engineering.\n\nBuilding a future-ready industrial facility requires a paradigm shift in how we approach electrical infrastructure. At PCEC, we are advising our enterprise clients to invest in advanced microgrid capabilities, redundant switchgear architectures, and intelligent load-shedding systems. By hardening your facility's internal distribution network and integrating resilient backup generation, you insulate your operations from external volatility. Operational resilience is not merely about keeping the lights on; it is about protecting your bottom line, safeguarding critical equipment, and maintaining uncompromising uptime in the face of an evolving Texas power landscape.",
+    "original_title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities\u2019 Challenges Today",
+    "image": "images/blog/post_580.jpg"
+  },
+  {
     "id": 579,
     "date": "Dec 06, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "A recent gas plant approval in West Virginia, despite opposition over load growth and ratepayer risk, underscores critical national energy challenges. For Texas commercial and industrial entities, this highlights the imperative for robust electrical infrastructure planning and operational resilience amidst evolving grid dynamics.",
     "content": "The recent approval of a $2.5 billion gas plant for FirstEnergy utilities in West Virginia, despite significant opposition citing concerns over load growth projections and the shifting of project risk to ratepayers, serves as a poignant indicator of the complex national dialogue surrounding energy infrastructure. While geographically distant, the underlying challenges \u2013 accurately forecasting demand, ensuring adequate generation capacity, and prudently allocating development costs \u2013 are universal.\n\nThis development underscores a critical juncture in North American energy policy and investment. For commercial and industrial sectors, particularly those operating within rapidly expanding economies like Texas, these macro trends translate directly into considerations for grid stability, long-term energy pricing, and ultimately, operational resilience. The contention around load growth projections, specifically, resonates strongly here in Texas, where unprecedented demographic and industrial expansion continually tests existing infrastructure and necessitates strategic foresight.",
     "original_title": "FirstEnergy utilities get approval for $2.5B gas plant in West Virginia",
-    "image": "images/blog/post_560.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 559,
