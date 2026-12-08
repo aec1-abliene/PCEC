@@ -1,5 +1,15 @@
 [
   {
+    "id": 584,
+    "date": "Dec 08, 2026",
+    "category": "Industrial Tech",
+    "title": "TXU Energy and Enphase Pilot Signals a New Era for Texas Industrial Energy Resilience",
+    "summary": "TXU Energy's new partnership with Enphase introduces battery-based retail choice plans that leverage Virtual Power Plants to enhance grid stability and operational resilience for Texas facilities.",
+    "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors, I continuously monitor shifts in our state's power ecosystem to ensure our commercial and industrial clients remain operational, resilient, and cost-effective. Recently, TXU Energy announced a strategic pilot-scale partnership with Enphase Energy to deploy advanced battery-based retail choice plans. For Texas facility managers and plant operators, this development is more than just a consumer tech headline\u2014it is a clear indicator of where our regional grid infrastructure is heading.\n\nThe integration of distributed energy resources (DERs) through Virtual Power Plant (VPP) architectures represents a fundamental shift in how large-scale power consumers manage operational risk. In ERCOT\u2019s volatile market environment, relying solely on traditional grid supply exposes industrial facilities to severe price spikes and curtailment risks. By utilizing intelligent, Enphase-backed battery storage systems tied to retail choice frameworks, commercial enterprises can dynamically manage load shifting, buffer against sudden grid instability, and monetize their stored capacity. At PCEC, we advise our industrial partners to evaluate how these emerging VPP capabilities can be integrated into their existing switchgear and sub-station architecture to guarantee absolute uptime and long-term energy independence.",
+    "original_title": "TXU Energy taps Enphase for battery-based retail choice plan",
+    "image": "images/blog/post_584.jpg"
+  },
+  {
     "id": 583,
     "date": "Dec 08, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "The latest utility earnings report signals a strategic shift in Texas's energy priorities, driven by political dynamics and affordability concerns. Commercial and industrial operations must prioritize robust, adaptable electrical infrastructure to maintain operational resilience and cost efficiency.",
     "content": "The Q3 2026 earnings reports from Texas utilities reveal a notable recalibration of strategic priorities, shifting from aggressive projections centered solely on data center expansion to a more diversified approach acknowledging broader load growth drivers. This pivot, coupled with explicit concerns over energy affordability and the cultivation of strong relationships with incoming political officials, underscores a new era of careful navigation for the state's energy providers. For commercial and industrial (C&I) enterprises across Texas, this signals a critical juncture requiring proactive assessment of their own electrical infrastructure. Political transitions can introduce regulatory uncertainty, while a diversified load growth strategy suggests an evolving demand landscape. Moreover, the emphasis on energy affordability directly impacts operational budgets, demanding greater efficiency and strategic power management from every facility.\n\nAs your Chief Electrical Engineer, I stress that operational resilience is no longer merely a best practice; it is an imperative. PCEC\u2019s deep expertise in industrial electrical systems positions us uniquely to assist Texas businesses in fortifying their infrastructure against these evolving challenges. This involves rigorous electrical systems auditing, implementing advanced energy management solutions, integrating distributed generation and battery storage where beneficial, and ensuring switchgear and distribution systems are robust enough to withstand grid fluctuations while optimizing cost. Our objective is to empower your operations with future-proofed electrical systems that not only reduce vulnerability to external shifts but also enhance efficiency and profitability, securing your competitive advantage in an increasingly complex energy landscape.",
     "original_title": "2026 Q3 earnings roundup: Utilities seek to reassure investors amid election fallout",
-    "image": "images/blog/post_564.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 563,
