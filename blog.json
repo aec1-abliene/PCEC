@@ -1,5 +1,15 @@
 [
   {
+    "id": 593,
+    "date": "Dec 16, 2026",
+    "category": "Industrial Tech",
+    "title": "Edge Computing and Fleet Electrification: The New Frontier for Texas Industrial Power Resilience",
+    "summary": "Highland Electric Fleets' integration of edge computing into bus yards offers a blueprint for scaling heavy power demands without relying on traditional ERCOT grid upgrades.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I am closely monitoring the intersection of heavy fleet electrification and advanced load management. Recent industry developments, such as Highland Electric Fleets incorporating edge compute capabilities into school bus depots, represent a massive paradigm shift in how we approach high-density power utilization. By establishing local processing centers at these depots, operators can roughly quadruple power utilization at 2-5 megawatt sites entirely bypassing the need for expensive onsite generation or sluggish local utility grid upgrades. For commercial and industrial facilities across Texas, this strategy provides a vital lesson in operational resilience.\n\nOperating within the unique constraints of the ERCOT market requires industrial stakeholders to maximize existing infrastructure capacity without triggering costly transmission service provider (TSP) bottlenecks or lengthy interconnection queues. Edge-managed micro-load balancing allows heavy assets\u2014like massive electric vehicle fleets\u2014to dynamically analyze grid conditions, local weather patterns, and demand response signals in real time. At PCEC, we are advising our C&I clients to look closely at these decentralized computational models. Integrating edge intelligence into heavy electrical switchgear, transformer banks, and distribution panels ensures that massive power draws are intelligently throttled and distributed. This not only protects facility assets from catastrophic overloads but also fortifies the operational continuity of Texas industrial infrastructure against an increasingly volatile energy landscape.",
+    "original_title": "Highland Electric Fleets adding edge compute to school bus yards",
+    "image": "images/blog/post_593.jpg"
+  },
+  {
     "id": 592,
     "date": "Dec 16, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "The Southwest Power Pool projects a staggering 90% increase in peak electricity demand by 2035, signaling a critical need for Texas commercial and industrial enterprises to re-evaluate and fortify their electrical infrastructure for unparalleled operational resilience.",
     "content": "The Southwest Power Pool (SPP), a vital grid operator for much of the central United States, including significant portions of Texas, has released a sobering projection within its 2026 Integrated Transmission Plan: a potential 90% surge in peak electricity demand across its territory by 2035. This is not merely an incremental increase; it represents a monumental acceleration in energy consumption driven by burgeoning economic development, industrial expansion, widespread electrification initiatives, and rapid population growth within our state. Such an unprecedented escalation in demand places immense pressure on existing transmission and distribution infrastructure, demanding urgent and strategic investment to maintain grid stability and prevent systemic vulnerabilities. For businesses operating in Texas, this forecast underscores an imminent and profound challenge to the reliable and cost-effective supply of power that underpins all commercial and industrial operations.\n\nFor Parker County Electrical Contractors, this data point is a clarion call for proactive infrastructure fortification across Texas's commercial and industrial sectors. The projected demand surge translates directly into increased risk of grid instability, voltage fluctuations, and potential localized outages \u2013 all of which can severely disrupt operations, jeopardize data integrity, and incur significant financial losses for businesses. Therefore, the imperative for operational resilience has never been greater. Commercial and industrial entities must move beyond reactive maintenance to embrace comprehensive electrical assessments, strategic system upgrades, and the integration of advanced solutions such as uninterruptible power supplies (UPS), generator systems, and even microgrid development. PCEC stands ready to partner with businesses to navigate this complex landscape, designing and implementing robust, future-proof electrical infrastructures that not only meet the demands of tomorrow but also ensure uninterrupted productivity and enhanced safety in the face of an evolving energy future.",
     "original_title": "SPP expands with new Colorado member, $22.8B transmission plan",
-    "image": "images/blog/post_573.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 572,
