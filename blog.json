@@ -1,5 +1,15 @@
 [
   {
+    "id": 596,
+    "date": "Dec 17, 2026",
+    "category": "Industrial Tech",
+    "title": "FERC Complaints and Texas Infrastructure: Securing Operational Resilience Amid Grid Shakes",
+    "summary": "Recent FERC complaints regarding regional transmission governance underscore the critical need for Texas commercial and industrial facilities to fortify their internal electrical infrastructure against broader regulatory and grid instability.",
+    "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors, I monitor regulatory shifts across national power markets closely, because policy friction at the federal level invariably cascades down to regional reliability. Recent headlines regarding states filing a formal Federal Energy Regulatory Commission (FERC) complaint over PJM Interconnection's governance\u2014sparked by disputes over capacity markets and permitting reform\u2014signal a turbulent era for grid management. While PJM operates in the Mid-Atlantic, the underlying tensions mirror the intense pressures facing grid operators nationwide, including our own ERCOT market right here in Texas. For commercial and industrial (C&I) facilities, these jurisdictional and governance battles translate into heightened volatility, shifting interconnection timelines, and potential vulnerabilities in long-term power delivery.\n\nIn heavy industrial sectors across Parker County and the broader Lone Star State, operational resilience cannot depend solely on the stability of the public utility. When regulatory uncertainty stymies transmission development and grid modernization, heavy power users must take proactive measures to safeguard their bottom lines. At PCEC, we advise our industrial partners to treat their electrical infrastructure as a localized fortress. This means investing in robust microgrid capabilities, advanced power quality monitoring, uninterruptible power supplies (UPS), and automated switching gear that can seamlessly isolate your facility from regional grid disturbances. Regulatory frameworks will continue to evolve through contentious legal battles at FERC, but by hardening your facility's internal distribution and generation capabilities, you ensure that your operations remain immune to macro-level grid politics.",
+    "original_title": "States file FERC complaint over PJM governance, citing permitting reform law",
+    "image": "images/blog/post_596.jpg"
+  },
+  {
     "id": 595,
     "date": "Dec 17, 2026",
     "category": "Industrial Tech",
