@@ -1,5 +1,15 @@
 [
   {
+    "id": 599,
+    "date": "Dec 18, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating Energy Volatility: What Offshore Wind Litigation Means for Texas Industrial Infrastructure",
+    "summary": "Recent high-stakes legal battles over multi-billion-dollar renewable energy cancellations highlight the fragile nature of national generation portfolios, emphasizing the need for robust industrial infrastructure in Texas.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, my focus is singular: the operational resilience and uninterrupted power delivery of our commercial and industrial clients across Texas. Recent national headlines\u2014specifically New York's ongoing multi-state litigation contesting the federal buyback and cancellation of a massive 2.8-gigawatt offshore wind portfolio\u2014signal deeper systemic volatility in the United States energy transition. While these legal battles unfold on the East Coast, the ripple effects on national capacity planning, supply chain dynamics, and regulatory predictability directly impact how industrial facilities must posture themselves for long-term operational continuity.\n\nFor Texas facilities operating within the ERCOT grid, these large-scale generation disputes underscore the absolute necessity of localized grid independence, advanced switchgear maintenance, and robust backup power systems. When federal energy policies face sudden judicial challenges and corporate development pipelines stall, wholesale power markets experience unpredictable pricing and capacity shifts. Industrial plants, manufacturing hubs, and commercial complexes cannot afford to leave their uptime vulnerable to macroeconomic regulatory friction. Proactive facility management now requires hardened high-voltage distribution networks, automated transfer schemes, and rigorous power-quality audits to ensure that whatever regulatory or supply-side shocks materialize nationally, your operations remain powered, protected, and profitable.",
+    "original_title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+    "image": "images/blog/post_599.jpg"
+  },
+  {
     "id": 598,
     "date": "Dec 18, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As Texas industrial operators face escalating grid volatility, emerging long-duration energy storage technologies like Energy Dome's thermo-mechanical $\\text{CO}_2$ battery offer a vital blueprint for commercial microgrids and operational continuity.",
     "content": "At Parker County Electrical Contractors, our primary mandate for our commercial and industrial clients across North Texas is absolute operational resilience. Recent global developments in energy storage\u2014specifically Energy Dome\u2019s pioneering 20-MW/200-MWh closed-loop $\\text{CO}_2$ battery project in Sardinia, which delivers a critical 10-hour discharge duration\u2014signal a transformative shift in how heavy industry approaches backup power and load shifting. Traditional lithium-ion systems, while effective for short-duration frequency regulation, frequently fall short of the multi-hour requirements demanded by continuous manufacturing plants, heavy machinery operations, and large-scale commercial facilities facing extended curtailment events.\n\nFor Texas facilities operating under the unique pressures of the ERCOT market, long-duration energy storage (LDES) is no longer a futuristic concept; it is an emerging engineering imperative. The thermo-mechanical process utilizing carbon dioxide in a closed-loop system avoids the raw material bottlenecks and degradation vulnerabilities inherent in conventional chemical batteries, offering a scalable, site-agnostic solution for industrial parks and high-demand campuses. As your Chief Electrical Engineer, my team is actively analyzing how these high-capacity generation paradigms integrate with heavy switchgear, advanced microgrid controllers, and high-voltage distribution infrastructure. Integrating such robust storage technologies into local commercial frameworks ensures that Parker County businesses maintain uninterrupted operational integrity, neutralizing grid instability and safeguarding critical capital assets against unforeseen power disruptions.",
     "original_title": "Energy Dome\u2019s CO2 Battery Provides 10-Hour Storage in Sardinia With Other Projects Planned",
-    "image": "images/blog/post_579.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 578,
