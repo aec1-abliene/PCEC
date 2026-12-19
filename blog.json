@@ -1,5 +1,15 @@
 [
   {
+    "id": 600,
+    "date": "Dec 19, 2026",
+    "category": "Industrial Tech",
+    "title": "Decarbonized Power Generation: What the Broadwing Energy Center Means for Texas Industrial Infrastructure",
+    "summary": "The groundbreaking of the 400-MW Broadwing Energy Center in Illinois, featuring integrated carbon capture and massive tech-giant backing, signals a pivotal shift in industrial power generation that will directly influence Texas commercial and manufacturing resilience.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I closely monitor shifts in national power generation infrastructure, particularly those that redefine the intersection of heavy industry, grid reliability, and decarbonization. Recently, construction broke ground on the 400-megawatt Broadwing Energy Center outside Decatur, Illinois. Backed by tech giant Google, this facility is designed to capture and store over 2 million tons of CO2 annually on site. With a staggering capital expenditure exceeding $7,000 per kilowatt, this project is not merely a power plant; it is a masterclass in industrial-scale operational resilience and environmental compliance.\n\nFor our commercial and industrial clients across North Texas and the broader Lone Star State, projects like Broadwing offer a vital glimpse into the future of high-reliability power systems. Texas remains the industrial beating heart of the United States, driven by heavy manufacturing, petrochemical processing, and rapidly expanding data center footprints. As ERCOT navigates unprecedented load growth and the delicate balance of grid stability, heavy power consumers are increasingly looking toward localized, dispatchable generation equipped with carbon mitigation capabilities. The integration of high-capacity carbon capture requires complex medium-voltage distribution, robust switchgear, and advanced automation to handle parasitic load demands without compromising primary grid output.\n\nAt PCEC, we understand that industrial facility managers and plant engineers cannot afford downtime in the name of modernization. Implementing next-generation thermal generation and heavy electrical infrastructure demands rigorous engineering oversight, precise load profiling, and meticulous execution of high-voltage systems. Whether your facility is preparing for tighter environmental mandates or seeking microgrid-level operational independence, the evolution of plants like Broadwing proves that the future belongs to resilient, high-efficiency, and environmentally sophisticated power assets. We stand ready to help Parker County industries design, install, and maintain the electrical backbones required for this demanding new era of industrial power.",
+    "original_title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+    "image": "images/blog/post_600.jpg"
+  },
+  {
     "id": 599,
     "date": "Dec 18, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As Texas commercial and industrial sectors face escalating grid demands and environmental volatility, robust behind-the-meter infrastructure is no longer optional\u2014it is the baseline for operational survival.",
     "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I spend a significant amount of time evaluating the macro-level conversations shaping our industry\u2014such as recent dialogues on utility challenges and grid resilience. For heavy commercial and industrial (C&I) operators across Texas, the writing on the wall is clear: reliance on the public grid alone is a vulnerability. Between extreme weather events, surging industrial demand, and complex regulatory shifts, facilities must transition from reactive maintenance to proactive, high-availability power engineering.\n\nBuilding a future-ready industrial facility requires a paradigm shift in how we approach electrical infrastructure. At PCEC, we are advising our enterprise clients to invest in advanced microgrid capabilities, redundant switchgear architectures, and intelligent load-shedding systems. By hardening your facility's internal distribution network and integrating resilient backup generation, you insulate your operations from external volatility. Operational resilience is not merely about keeping the lights on; it is about protecting your bottom line, safeguarding critical equipment, and maintaining uncompromising uptime in the face of an evolving Texas power landscape.",
     "original_title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities\u2019 Challenges Today",
-    "image": "images/blog/post_580.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 579,
