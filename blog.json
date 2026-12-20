@@ -1,5 +1,15 @@
 [
   {
+    "id": 605,
+    "date": "Dec 20, 2026",
+    "category": "Industrial Tech",
+    "title": "Engineering Operational Resilience: Future-Proofing Texas Healthcare Infrastructure",
+    "summary": "As Texas healthcare facilities face unprecedented grid volatility and evolving regulatory standards, PCEC explores the advanced electrical engineering strategies required to safeguard critical patient care infrastructure.",
+    "content": "In the demanding landscape of Texas commercial and industrial infrastructure, healthcare facilities occupy a tier of their own. Recent industry insights from *Consulting-Specifying Engineer* highlight the pressing need to design healthcare environments capable of weathering tomorrow's multifaceted challenges. For Parker County Electrical Contractors (PCEC), this is not merely a design exercise\u2014it is an absolute operational imperative. Texas medical campuses face unique pressures, from extreme weather events testing the limits of ERCOT to rigorous compliance mandates under NFPA 99 and NEC Article 517. Building for the future demands a paradigm shift from basic code compliance to absolute operational resilience.\n\nTo achieve this, our engineering approach focuses on robust, fault-tolerant electrical architectures. This means integrating advanced microgrid capabilities, highly reliable redundant automatic transfer switches (ATS), and scalable backup generation that can sustain critical loads indefinitely during grid failures. Furthermore, as medical imaging and diagnostic technologies advance, power quality and harmonic mitigation become critical to prevent catastrophic equipment failure and ensure uninterrupted patient care. By deploying intelligent power monitoring systems and future-proofing distribution switchgear, PCEC helps Texas healthcare providers fortify their facilities against both environmental volatility and escalating power demands. True infrastructure resilience is engineered into the foundation, ensuring that when the grid is tested, patient safety remains uncompromised.",
+    "original_title": "Know how to design healthcare facilities for tomorrow\u2019s challenges",
+    "image": "images/blog/post_605.jpg"
+  },
+  {
     "id": 604,
     "date": "Dec 20, 2026",
     "category": "Industrial Tech",
