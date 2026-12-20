@@ -1,5 +1,15 @@
 [
   {
+    "id": 604,
+    "date": "Dec 20, 2026",
+    "category": "Industrial Tech",
+    "title": "Small Modular Reactors and the Future of Texas Industrial Power Resilience",
+    "summary": "Analyzing the paradigm shift in industrial energy supply as tech giants and utilities leverage Small Modular Reactors (SMRs) to secure ultra-reliable, baseload power.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I am tracking the rapid evolution of our national power grid very closely. Recent industry reports detailing Amazon and Vistra Energy\u2019s prospective deployment of X-energy Xe-100 high-temperature, helium-cooled Small Modular Reactors (SMRs) at the Beaver Valley plant in Pennsylvania signal a monumental shift in how high-density power consumers approach grid stability. For commercial and industrial (C&I) facilities, particularly within the heavy industrial corridors of Texas, this move underscores an undeniable reality: the future of operational resilience demands dedicated, high-capacity, carbon-free baseload generation that bypasses traditional transmission bottlenecks.\n\nWhile this specific project is breaking ground in Pennsylvania, the implications for Texas electrical infrastructure are profound. As ERCOT faces unprecedented demand surges driven by advanced manufacturing, data center proliferation, and industrial electrification, relying solely on legacy grid infrastructure introduces unacceptable operational risk. SMR technology offers our sector a distinct advantage\u2014scalable, localized nuclear generation capable of delivering continuous high-temperature process heat and massive electrical output without the intermittency liabilities of wind and solar. For Texas industrial operators, integrating next-generation nuclear solutions into the broader energy ecosystem will soon transition from an innovative concept to a critical strategy for mitigating downtime, avoiding curtailment, and safeguarding long-term industrial profitability.",
+    "original_title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+    "image": "images/blog/post_604.jpg"
+  },
+  {
     "id": 603,
     "date": "Dec 20, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "TXU Energy's new partnership with Enphase introduces battery-based retail choice plans that leverage Virtual Power Plants to enhance grid stability and operational resilience for Texas facilities.",
     "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors, I continuously monitor shifts in our state's power ecosystem to ensure our commercial and industrial clients remain operational, resilient, and cost-effective. Recently, TXU Energy announced a strategic pilot-scale partnership with Enphase Energy to deploy advanced battery-based retail choice plans. For Texas facility managers and plant operators, this development is more than just a consumer tech headline\u2014it is a clear indicator of where our regional grid infrastructure is heading.\n\nThe integration of distributed energy resources (DERs) through Virtual Power Plant (VPP) architectures represents a fundamental shift in how large-scale power consumers manage operational risk. In ERCOT\u2019s volatile market environment, relying solely on traditional grid supply exposes industrial facilities to severe price spikes and curtailment risks. By utilizing intelligent, Enphase-backed battery storage systems tied to retail choice frameworks, commercial enterprises can dynamically manage load shifting, buffer against sudden grid instability, and monetize their stored capacity. At PCEC, we advise our industrial partners to evaluate how these emerging VPP capabilities can be integrated into their existing switchgear and sub-station architecture to guarantee absolute uptime and long-term energy independence.",
     "original_title": "TXU Energy taps Enphase for battery-based retail choice plan",
-    "image": "images/blog/post_584.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 583,
