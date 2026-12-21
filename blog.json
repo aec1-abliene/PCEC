@@ -1,5 +1,15 @@
 [
   {
+    "id": 606,
+    "date": "Dec 21, 2026",
+    "category": "Industrial Tech",
+    "title": "Hardening Texas Healthcare Infrastructure: Engineering Resilient Electrical and Mechanical Systems Against Pathogen Risks",
+    "summary": "Recent engineering case studies highlight the critical integration of robust electrical infrastructure in driving advanced mechanical solutions, such as copper-silver ionization and pressure zoning, to mitigate Legionella risks in mission-critical Texas healthcare facilities.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I view operational resilience through a lens that encompasses far more than just uninterruptible power supplies and switchgear reliability. Modern industrial and commercial facilities\u2014particularly mission-critical healthcare environments across Texas\u2014demand a holistic convergence of electrical engineering and mechanical precision to safeguard human life and maintain continuous operations. A recent industry case study detailing how a major hospital engineered its domestic hot water system to mitigate Legionella risks underscores a vital reality: advanced mechanical mitigation strategies, including copper-silver ionization, precision pressure zoning, and minimized piping runs, are entirely dependent upon the uninterrupted, reliable power distribution systems that drive them.\n\nFor our commercial and industrial clients operating in the demanding Texas climate, system failure is simply not an option. Integrating complex water treatment systems and dynamic pressure-zoning controls introduces significant electrical loads and demands rigorous control integration. These systems require redundant power pathways, sophisticated automation panels, and meticulous load calculations to ensure continuous operation without tripping upstream breakers or succumbing to voltage sags. At PCEC, our approach to industrial electrical infrastructure focuses on engineering power distribution architectures that anticipate the rigorous demands of modern facility safeguards. By aligning our electrical designs with the stringent uptime and safety requirements of critical mechanical assets, we help Texas enterprises build true operational resilience from the transformer down to the terminal device.",
+    "original_title": "Case study: How one hospital reduced its Legionella risk",
+    "image": "images/blog/post_606.jpg"
+  },
+  {
     "id": 605,
     "date": "Dec 20, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As Virtual Power Plants evolve nationwide by integrating flexible reserve thresholds, Texas commercial and industrial facilities must look toward advanced battery storage strategies to fortify their operations against grid instability.",
     "content": "In the modern industrial landscape, energy reliability is no longer just a utility concern\u2014it is the foundational pillar of operational resilience. Recent developments in municipal Virtual Power Plants (VPPs)\u2014such as hardware advancements allowing granular control over discharge thresholds and guaranteed reserve capacities\u2014signal a paradigm shift in how distributed energy resources are managed. While these programs currently take root in regions like Massachusetts, the underlying engineering principles carry profound implications for commercial and industrial (C&I) facilities operating within the unique, high-stress environment of the Texas grid.\n\nFor Texas plant managers, facility directors, and corporate electrical engineers, relying solely on traditional standby generation is increasingly insufficient against extreme weather events and fluctuating load demands. The ability to dynamically participate in demand-response and VPP frameworks while safeguarding a strict percentage of localized battery storage for mission-critical backup represents the gold standard of electrical continuity. At Parker County Electrical Contractors, we advise our industrial clients to integrate scalable, high-capacity energy storage systems equipped with intelligent load-shedding and programmable reserve margins. By architecting resilient distribution systems that mirror the adaptability of advanced VPP models, Texas enterprises can ensure uninterrupted operations, protect sensitive heavy machinery from power quality anomalies, and transform their electrical infrastructure into a strategic operational asset.",
     "original_title": "Massachusetts municipal VPP adds another battery option",
-    "image": "images/blog/post_586.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 585,
