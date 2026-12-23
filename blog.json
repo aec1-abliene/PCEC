@@ -1,5 +1,15 @@
 [
   {
+    "id": 613,
+    "date": "Dec 23, 2026",
+    "category": "Industrial Tech",
+    "title": "Advanced Nuclear and Grid Resiliency: What Kairos Power\u2019s Latest Move Means for Texas Industrial Infrastructure",
+    "summary": "Advanced nuclear developers are locking in critical turbine manufacturing capacity, signaling a major shift toward reliable, baseload generation that will heavily impact high-demand industrial power markets like Texas.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I monitor the horizon for shifts in macro-generation that directly impact the operational resilience of our commercial and industrial clients. Recent news that advanced nuclear developer Kairos Power has secured engineering and manufacturing capacity from Omterra (formerly Siemens Energy) for its Hermes 2 nuclear plant steam turbine-generator package is a watershed moment for heavy industry. While the physical hardware is taking shape to support projects in Tennessee, the ripple effects of this manufacturing milestone extend directly into the heart of the Texas electrical grid. For heavy manufacturing, data centers, and critical infrastructure across the Lone Star State, the race to secure reliable, carbon-free baseload power is no longer theoretical\u2014it is actively reshaping our industrial future.\n\nThe integration of advanced Generation IV nuclear technologies into our regional energy paradigm offers an unprecedented solution to the capacity constraints plaguing modern grids. In industrial power markets like Texas, where soaring demand driven by rapid industrialization and population growth constantly tests reserve margins, intermittent renewables alone cannot guarantee the 24/7 uptime required by heavy continuous operations. By locking down steam turbine-generator supply chains years in advance, developers like Kairos are proving that scalable, walk-away safe nuclear solutions are moving from the drafting table to reality. At Parker County Electrical Contractors, we advise our industrial partners to prepare their internal high-voltage distribution networks, switchgear configurations, and microgrid integrations for a future where small modular reactors (SMRs) play a pivotal role in localized grid stability. Ensuring operational continuity means aligning today's facility infrastructure with tomorrow's advanced generation architecture.",
+    "original_title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+    "image": "assets/logo.png"
+  },
+  {
     "id": 612,
     "date": "Dec 23, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Highland Electric Fleets' integration of edge computing into bus yards offers a blueprint for scaling heavy power demands without relying on traditional ERCOT grid upgrades.",
     "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I am closely monitoring the intersection of heavy fleet electrification and advanced load management. Recent industry developments, such as Highland Electric Fleets incorporating edge compute capabilities into school bus depots, represent a massive paradigm shift in how we approach high-density power utilization. By establishing local processing centers at these depots, operators can roughly quadruple power utilization at 2-5 megawatt sites entirely bypassing the need for expensive onsite generation or sluggish local utility grid upgrades. For commercial and industrial facilities across Texas, this strategy provides a vital lesson in operational resilience.\n\nOperating within the unique constraints of the ERCOT market requires industrial stakeholders to maximize existing infrastructure capacity without triggering costly transmission service provider (TSP) bottlenecks or lengthy interconnection queues. Edge-managed micro-load balancing allows heavy assets\u2014like massive electric vehicle fleets\u2014to dynamically analyze grid conditions, local weather patterns, and demand response signals in real time. At PCEC, we are advising our C&I clients to look closely at these decentralized computational models. Integrating edge intelligence into heavy electrical switchgear, transformer banks, and distribution panels ensures that massive power draws are intelligently throttled and distributed. This not only protects facility assets from catastrophic overloads but also fortifies the operational continuity of Texas industrial infrastructure against an increasingly volatile energy landscape.",
     "original_title": "Highland Electric Fleets adding edge compute to school bus yards",
-    "image": "images/blog/post_593.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 592,
