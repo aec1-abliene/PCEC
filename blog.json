@@ -1,5 +1,15 @@
 [
   {
+    "id": 616,
+    "date": "Dec 24, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating the DOE's New Foreign Grid Equipment Rules: Operational Resilience for Texas Industries",
+    "summary": "The Department of Energy's proposed foreign grid equipment regulations introduce critical compliance challenges for Texas commercial and industrial facilities, demanding a proactive stance on supply chain security.",
+    "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors, my primary focus is the uninterrupted operational resilience of our clients' commercial and industrial facilities across Texas. Recently, the U.S. Department of Energy (DOE) released draft rules concerning foreign-sourced grid equipment. While the proposal avoids a blunt, blanket ban\u2014opting instead for a nuanced approach\u2014industry stakeholders and legal experts have rightly pointed out that the current framework lacks critical implementation details. For Texas operators relying on robust, scalable power systems to drive manufacturing plants, data centers, and heavy industrial complexes, this regulatory ambiguity introduces both risk and responsibility.\n\nThe crux of the matter lies in the details that will inevitably shape the final rule. With major manufacturing and utility groups currently reviewing the text, facility directors and plant managers cannot afford a wait-and-see mentality. Supply chain transparency for transformers, switchgear, and critical control systems is no longer just a matter of procurement efficiency; it is a vital pillar of national security and facility uptime. At PCEC, we are closely monitoring these federal developments to help our industrial partners audit their existing electrical infrastructure, assess foreign-component exposure, and future-proof their operations against sudden regulatory shifts. By hardening your facility's electrical ecosystem today, you ensure absolute operational continuity tomorrow, safeguarding your bottom line against evolving compliance mandates.",
+    "original_title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+    "image": "images/blog/post_616.jpg"
+  },
+  {
     "id": 615,
     "date": "Dec 24, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent FERC complaints regarding regional transmission governance underscore the critical need for Texas commercial and industrial facilities to fortify their internal electrical infrastructure against broader regulatory and grid instability.",
     "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors, I monitor regulatory shifts across national power markets closely, because policy friction at the federal level invariably cascades down to regional reliability. Recent headlines regarding states filing a formal Federal Energy Regulatory Commission (FERC) complaint over PJM Interconnection's governance\u2014sparked by disputes over capacity markets and permitting reform\u2014signal a turbulent era for grid management. While PJM operates in the Mid-Atlantic, the underlying tensions mirror the intense pressures facing grid operators nationwide, including our own ERCOT market right here in Texas. For commercial and industrial (C&I) facilities, these jurisdictional and governance battles translate into heightened volatility, shifting interconnection timelines, and potential vulnerabilities in long-term power delivery.\n\nIn heavy industrial sectors across Parker County and the broader Lone Star State, operational resilience cannot depend solely on the stability of the public utility. When regulatory uncertainty stymies transmission development and grid modernization, heavy power users must take proactive measures to safeguard their bottom lines. At PCEC, we advise our industrial partners to treat their electrical infrastructure as a localized fortress. This means investing in robust microgrid capabilities, advanced power quality monitoring, uninterruptible power supplies (UPS), and automated switching gear that can seamlessly isolate your facility from regional grid disturbances. Regulatory frameworks will continue to evolve through contentious legal battles at FERC, but by hardening your facility's internal distribution and generation capabilities, you ensure that your operations remain immune to macro-level grid politics.",
     "original_title": "States file FERC complaint over PJM governance, citing permitting reform law",
-    "image": "images/blog/post_596.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 595,
