@@ -1,5 +1,15 @@
 [
   {
+    "id": 624,
+    "date": "Dec 29, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating DOE Bulk-Power Security Rules: Protecting Texas Industrial Infrastructure from Procurement Bottlenecks",
+    "summary": "The Department of Energy's proposed bulk-power system security rules introduce complex procurement challenges for Texas commercial and industrial facilities, demanding proactive supply-chain resilience and rigorous vendor vetting.",
+    "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors (PCEC), my primary focus remains unyielding: ensuring absolute operational continuity and structural resilience for our commercial and industrial clients across Texas. Recently, legal and energy finance analysts have raised significant flags regarding the Department of Energy\u2019s (DOE) proposed bulk-power system security rules. While these regulations are fundamentally designed to fortify the U.S. grid against escalating geopolitical and cyber threats, they threaten to severely complicate equipment procurement, delay project financing, and intensify supplier due diligence in an already strained industrial supply chain.\n\nFor Texas facilities operating within the ERCOT market\u2014where industrial demand scales rapidly and downtime carries a catastrophic financial cost\u2014these evolving federal restrictions cannot be treated as distant administrative updates. Foreign-produced bulk-power system equipment, ranging from high-voltage transformers to critical switchgear and automated control systems, faces unprecedented scrutiny. Facility managers, plant engineers, and developers must anticipate extended lead times and potential compliance hurdles when sourcing heavy electrical assets. At PCEC, we are actively advising our industrial partners to audit their supply chains immediately, forge relationships with vetted domestic and allied-nation manufacturers, and engineer redundancy into their capital expenditure timelines to insulate their operations from impending procurement bottlenecks.",
+    "original_title": "DOE\u2019s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
+    "image": "images/blog/post_624.jpg"
+  },
+  {
     "id": 623,
     "date": "Dec 29, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Analyzing the paradigm shift in industrial energy supply as tech giants and utilities leverage Small Modular Reactors (SMRs) to secure ultra-reliable, baseload power.",
     "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I am tracking the rapid evolution of our national power grid very closely. Recent industry reports detailing Amazon and Vistra Energy\u2019s prospective deployment of X-energy Xe-100 high-temperature, helium-cooled Small Modular Reactors (SMRs) at the Beaver Valley plant in Pennsylvania signal a monumental shift in how high-density power consumers approach grid stability. For commercial and industrial (C&I) facilities, particularly within the heavy industrial corridors of Texas, this move underscores an undeniable reality: the future of operational resilience demands dedicated, high-capacity, carbon-free baseload generation that bypasses traditional transmission bottlenecks.\n\nWhile this specific project is breaking ground in Pennsylvania, the implications for Texas electrical infrastructure are profound. As ERCOT faces unprecedented demand surges driven by advanced manufacturing, data center proliferation, and industrial electrification, relying solely on legacy grid infrastructure introduces unacceptable operational risk. SMR technology offers our sector a distinct advantage\u2014scalable, localized nuclear generation capable of delivering continuous high-temperature process heat and massive electrical output without the intermittency liabilities of wind and solar. For Texas industrial operators, integrating next-generation nuclear solutions into the broader energy ecosystem will soon transition from an innovative concept to a critical strategy for mitigating downtime, avoiding curtailment, and safeguarding long-term industrial profitability.",
     "original_title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-    "image": "images/blog/post_604.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 603,
