@@ -1,5 +1,15 @@
 [
   {
+    "id": 622,
+    "date": "Dec 29, 2026",
+    "category": "Industrial Tech",
+    "title": "Grid Capacity and Commercial Resilience: Navigating Texas's Evolving Power Paradigm",
+    "summary": "As power generators grapple with surging large-load demands and debate regulated versus competitive market models, Texas industrial facilities must fortify their on-site electrical infrastructure to ensure uninterrupted operational resilience.",
+    "content": "Recent industry discussions, sparked by major independent power producers like AlphaGen questioning the shift back toward regulated generation amid PJM capacity crunches, highlight a critical vulnerability in modern electrical infrastructure. The exponential growth of energy-intensive operations\u2014from hyper-scale data centers to advanced manufacturing plants\u2014is placing unprecedented strain on regional grids across the United States. While competitive markets historically drove efficiency, the sheer scale of modern industrial load growth demands a radical re-evaluation of how capacity is planned, financed, and secured. For industrial and commercial operators in Texas, relying solely on the stability of the broader grid is no longer a viable strategy for risk mitigation.\n\nAt Parker County Electrical Contractors, we advise our industrial partners to view grid volatility not as an external variable, but as an engineering constraint that must be managed on-site. The ongoing debates surrounding generation ownership models underscore a fundamental truth: capacity margins are tightening. To protect continuous operations against potential supply shortfalls or price spikes, facility managers must invest in robust industrial electrical infrastructure. This includes upgrading switchgear, integrating advanced microgrid and battery energy storage systems (BESS), and ensuring automated load-shedding capabilities. By taking a proactive, engineering-first approach to facility power architecture, Texas businesses can insulate themselves from macroeconomic shifts in power generation and maintain absolute operational continuity.",
+    "original_title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+    "image": "images/blog/post_622.jpg"
+  },
+  {
     "id": 621,
     "date": "Dec 28, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent industry data reveals a staggering 48% increase in MEP commissioning revenue for 2026, signaling a massive shift toward rigorous operational resilience in commercial and industrial electrical infrastructure.",
     "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I analyze market shifts not just by financial metrics, but by what they reveal about the evolving demands placed on our critical infrastructure. Recent data from the 2026 Commissioning Giants report highlights an unprecedented 48% surge in mechanical, electrical, plumbing, and fire protection engineering design revenue, skyrocketing from $993.4 million in 2025 to $1.473 billion. With total project gross revenues topping $102.46 billion, the message from the industrial sector is unmistakably clear: baseline compliance is no longer enough. Facility owners and operators are heavily investing in rigorous, end-to-end commissioning to guarantee absolute system reliability, power quality, and operational continuity.\n\nHere in Texas, where industrial facilities face unique grid volatility, extreme weather events, and skyrocketing power demands from advanced manufacturing and data centers, this national trend hits close to home. Operational resilience is the ultimate currency for Texas enterprise. Without proactive, meticulous electrical commissioning\u2014ranging from medium-voltage distribution systems to complex automated switchgear\u2014even the most robust installations remain vulnerable to catastrophic downtime. At PCEC, we view this industry-wide emphasis on commissioning not as a regulatory hurdle, but as the gold standard for future-proofing commercial assets. Integrating comprehensive testing and validation protocols ensures that our regional infrastructure can withstand the rigorous demands of tomorrow, keeping Texas power-forward and economically dominant.",
     "original_title": "Commissioning Giants saw commissioning revenue climb in 2026",
-    "image": "images/blog/post_602.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 601,
