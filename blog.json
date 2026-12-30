@@ -1,5 +1,15 @@
 [
   {
+    "id": 626,
+    "date": "Dec 30, 2026",
+    "category": "Industrial Tech",
+    "title": "Navigating DOE Section 202(c) Orders: Operational Resilience for Texas Industrial Infrastructure",
+    "summary": "Recent surges in Department of Energy Section 202(c) emergency power orders underscore the critical need for operational resilience across Texas commercial and industrial electrical grids.",
+    "content": "As the Chief Electrical Engineer at Parker County Electrical Contractors, I monitor federal regulatory actions closely to safeguard our clients' assets. Recent reporting on the U.S. Department of Energy\u2019s utilization of Section 202(c) of the Federal Power Act reveals a staggering accumulation of emergency power orders and renewals. With dozens of directives issued and multiple orders active or looming at the turn of the year, it is evident that the stability of the broader U.S. power grid is under unprecedented strain. For commercial and industrial (C&I) operators in Texas, this macro-level volatility is not just industry news\u2014it is a direct call to action regarding site-level autonomy and power continuity.\n\nTexas sits within a uniquely isolated grid infrastructure, making local operational resilience paramount. When federal authorities must step in under emergency provisions to direct power generation and grid management, industrial facilities face heightened vulnerability to sudden supply curtailments, voltage sags, and unexpected downtime. At Parker County Electrical Contractors, we advise our C&I partners to move beyond baseline compliance. True operational resilience demands robust on-site redundancy, advanced switchgear maintenance, microgrid integration, and rigorous load-shedding protocols. By fortifying your facility's electrical distribution architecture today, you ensure uninterrupted operations tomorrow, insulating your bottom line from regulatory interventions and systemic grid failures alike.",
+    "original_title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+    "image": "images/blog/post_626.jpg"
+  },
+  {
     "id": 625,
     "date": "Dec 30, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "Recent engineering case studies highlight the critical integration of robust electrical infrastructure in driving advanced mechanical solutions, such as copper-silver ionization and pressure zoning, to mitigate Legionella risks in mission-critical Texas healthcare facilities.",
     "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I view operational resilience through a lens that encompasses far more than just uninterruptible power supplies and switchgear reliability. Modern industrial and commercial facilities\u2014particularly mission-critical healthcare environments across Texas\u2014demand a holistic convergence of electrical engineering and mechanical precision to safeguard human life and maintain continuous operations. A recent industry case study detailing how a major hospital engineered its domestic hot water system to mitigate Legionella risks underscores a vital reality: advanced mechanical mitigation strategies, including copper-silver ionization, precision pressure zoning, and minimized piping runs, are entirely dependent upon the uninterrupted, reliable power distribution systems that drive them.\n\nFor our commercial and industrial clients operating in the demanding Texas climate, system failure is simply not an option. Integrating complex water treatment systems and dynamic pressure-zoning controls introduces significant electrical loads and demands rigorous control integration. These systems require redundant power pathways, sophisticated automation panels, and meticulous load calculations to ensure continuous operation without tripping upstream breakers or succumbing to voltage sags. At PCEC, our approach to industrial electrical infrastructure focuses on engineering power distribution architectures that anticipate the rigorous demands of modern facility safeguards. By aligning our electrical designs with the stringent uptime and safety requirements of critical mechanical assets, we help Texas enterprises build true operational resilience from the transformer down to the terminal device.",
     "original_title": "Case study: How one hospital reduced its Legionella risk",
-    "image": "images/blog/post_606.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 605,
