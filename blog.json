@@ -1,5 +1,15 @@
 [
   {
+    "id": 625,
+    "date": "Dec 30, 2026",
+    "category": "Industrial Tech",
+    "title": "Beyond Lithium: Sodium-Ion Storage and Operational Resilience for Texas Industrial Infrastructure",
+    "summary": "As global battery leaders like CATL push sodium-ion adoption to counter thermal runaway and cold-weather vulnerabilities, Texas commercial and industrial facilities must prepare for a shift in utility-scale energy storage chemistry.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, my focus has always been operational continuity, personnel safety, and grid reliability for our commercial and industrial clients across Texas. Recent industry movements\u2014specifically global battery giant CATL\u2019s aggressive push to accelerate sodium-ion adoption in European markets\u2014signal a critical technological pivot that will soon reshape utility-scale and facility-level energy storage systems (BESS) right here in the Texas Interconnection.\n\nFor years, lithium-ion chemistries have dominated industrial backup power, microgrids, and peak-shaving applications. However, facility managers and electrical engineers are well aware of their inherent operational vulnerabilities: strict thermal management requirements, susceptibility to thermal runaway events, and degraded performance under extreme thermal loads. While Texas facilities benefit from high-density storage, our unique operating environment\u2014ranging from blistering summer heatwaves to severe winter freeze events like Winter Storm Uri\u2014demands greater resilience. Sodium-ion technology offers a compelling alternative, boasting superior low-temperature operational capabilities, enhanced thermal stability, and an abundant raw material supply chain that bypasses geopolitical lithium bottlenecks.\n\nFor industrial operations in Parker County and the broader Texas market, this global shift toward sodium-ion means we must look ahead at how facility microgrids, secondary backup systems, and heavy commercial substations are designed and integrated. Sodium-ion's lower risk of thermal runaway fundamentally alters indoor and outdoor NFPA-compliant installation parameters, potentially reducing heavy suppression overhead while increasing reliability during grid instability. At Parker County Electrical Contractors, we are continuously evaluating these emerging electrochemical alternatives to ensure our industrial partners remain at the vanguard of safe, scalable, and resilient power infrastructure.",
+    "original_title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
+    "image": "images/blog/post_625.jpg"
+  },
+  {
     "id": 624,
     "date": "Dec 29, 2026",
     "category": "Industrial Tech",
@@ -197,7 +207,7 @@
     "summary": "As Texas healthcare facilities face unprecedented grid volatility and evolving regulatory standards, PCEC explores the advanced electrical engineering strategies required to safeguard critical patient care infrastructure.",
     "content": "In the demanding landscape of Texas commercial and industrial infrastructure, healthcare facilities occupy a tier of their own. Recent industry insights from *Consulting-Specifying Engineer* highlight the pressing need to design healthcare environments capable of weathering tomorrow's multifaceted challenges. For Parker County Electrical Contractors (PCEC), this is not merely a design exercise\u2014it is an absolute operational imperative. Texas medical campuses face unique pressures, from extreme weather events testing the limits of ERCOT to rigorous compliance mandates under NFPA 99 and NEC Article 517. Building for the future demands a paradigm shift from basic code compliance to absolute operational resilience.\n\nTo achieve this, our engineering approach focuses on robust, fault-tolerant electrical architectures. This means integrating advanced microgrid capabilities, highly reliable redundant automatic transfer switches (ATS), and scalable backup generation that can sustain critical loads indefinitely during grid failures. Furthermore, as medical imaging and diagnostic technologies advance, power quality and harmonic mitigation become critical to prevent catastrophic equipment failure and ensure uninterrupted patient care. By deploying intelligent power monitoring systems and future-proofing distribution switchgear, PCEC helps Texas healthcare providers fortify their facilities against both environmental volatility and escalating power demands. True infrastructure resilience is engineered into the foundation, ensuring that when the grid is tested, patient safety remains uncompromised.",
     "original_title": "Know how to design healthcare facilities for tomorrow\u2019s challenges",
-    "image": "images/blog/post_605.jpg"
+    "image": "assets/logo.png"
   },
   {
     "id": 604,
