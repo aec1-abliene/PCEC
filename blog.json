@@ -1,5 +1,15 @@
 [
   {
+    "id": 627,
+    "date": "Dec 30, 2026",
+    "category": "Industrial Tech",
+    "title": "Powering the AI Boom: Decoding NRG\u2019s 1.2-GW Dedicated Gas Plant and Its Impact on Texas Industrial Infrastructure",
+    "summary": "NRG Energy's new 1.2-gigawatt dedicated gas-fired plant for an AI hyperscaler in Texas marks a paradigm shift in how commercial and industrial facilities must approach power resilience and grid independence.",
+    "content": "As Chief Electrical Engineer at Parker County Electrical Contractors, I am closely monitoring a monumental shift in the Texas energy landscape. NRG Energy\u2019s recent announcement to construct a 1.2-gigawatt natural gas-fired power plant\u2014dedicated almost exclusively to powering an AI and cloud data center hyperscaler in east-central Texas\u2014signals a new era for industrial electrical infrastructure. This 'Bring Your Own Power' (BYOP) model highlights an undeniable reality: the exponential power demands of artificial intelligence are rapidly outpacing traditional grid capacity, forcing heavy power users to forge direct-to-source generation agreements.\n\nFor commercial and industrial (C&I) operators across the Lone Star State, this development serves as both a warning and a blueprint. ERCOT continues to face unprecedented strain, and relying solely on the public wholesale market for uninterrupted, heavy-load operations is becoming an unacceptable business risk. The integration of localized, high-capacity generation like NRG's 1.2-GW plant sets a precedent for microgrid integration, high-voltage switchgear architecture, and dedicated feeder resilience. At PCEC, we are advising our industrial clients to reevaluate their power distribution topologies, emergency backup systems, and load-shedding protocols. To maintain operational continuity in an era defined by massive AI expansion, facility stakeholders must adopt proactive infrastructure strategies that bridge the gap between grid volatility and high-performance industrial demands.",
+    "original_title": "NRG Energy\u2019s First \u201cBring Your Own Power\u201d Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+    "image": "images/blog/post_627.jpg"
+  },
+  {
     "id": 626,
     "date": "Dec 30, 2026",
     "category": "Industrial Tech",
